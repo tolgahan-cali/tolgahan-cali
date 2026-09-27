@@ -1,6 +1,6 @@
 # Tolgahan Çalı
 
-**Frontend Developer** | Computer Programming Student at Istanbul Okan University
+**Frontend Developer**
 
 ---
 
